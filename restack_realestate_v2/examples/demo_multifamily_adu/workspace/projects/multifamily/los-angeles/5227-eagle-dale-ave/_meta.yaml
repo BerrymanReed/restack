@@ -1,0 +1,60 @@
+project:
+  id: "la-5227-eagle-dale-ave"
+  name: "5227 Eagle Dale Ave"
+  address: "5227 Eagle Dale Ave, Los Angeles, CA 90041"
+  city: "Los Angeles"
+  county: "Los Angeles County"
+  state: "CA"
+  property_type: "multifamily_plus_adu"
+  units_existing: 5
+  units_proposed_adu: 0
+  units_proposed_jadu: 0
+
+classification:
+  candidate_type: "buy_hold"
+  primary_strategy: "buy_hold"
+  hypothesis: "stable rent asset"
+
+source_data:
+  listing:
+    asking_price: 2700000
+    source_url: "Needs follow-up"
+  rent_roll:
+    actual_gross_monthly_rent: 17500
+  neighborhood:
+    analyst_status: "pending"
+
+assumptions:
+  acquisition:
+    purchase_price: 2700000
+    down_payment_ratio: 0.40
+    interest_rate: 0.065
+    amort_years: 30
+  exit:
+    exit_cap_rate: 0.065
+  finance:
+    refinance_rate: 0.067
+  growth:
+    perpetuity_growth_rate: 0.023
+
+outputs:
+  returns:
+    cash_on_cash: 2.1766
+  refinance:
+    refinance_proceeds: 2350746.27
+
+reviews:
+  pitch_review:
+    rating: "推荐"
+    file: "reviews/pitch-review.md"
+
+workflow:
+  status: "pitch_review_complete"
+  next_action: "/analyst-review"
+  status_history:
+    - "inboxed"
+    - "triaged"
+    - "pitch_review_complete"
+
+audit:
+  created_by: "restack-realestate"

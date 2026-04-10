@@ -1,0 +1,14 @@
+workspace: "~/restack_workspace"
+language: "bilingual"
+investment_profile: "real_estate_multifamily_adu"
+templates:
+  analyst_memo_language: "bilingual"
+  property_underwrite_language: "bilingual"
+  cfo_review_language: "bilingual"
+geo_focus:
+  country: "US"
+  state: "CA"
+  market_focus:
+    - "Los Angeles County"
+logging:
+  activity_log: "~/.istack/logs/activity.log"
