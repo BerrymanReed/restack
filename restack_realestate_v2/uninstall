@@ -1,6 +1,0 @@
-#!/bin/bash
-set -euo pipefail
-for skill in inbox triage pitch-review analyst-review property-underwrite cfo-review risk-review cio-review compliance-check ic-decision dd-request-list deal-compare portfolio-review search source-review meeting-prep debrief thesis-check term-sheet-review; do
-  rm -rf "$HOME/.openclaw/skills/$skill" || true
-done
-echo "Removed global OpenClaw skill copies from ~/.openclaw/skills"
